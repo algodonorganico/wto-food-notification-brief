@@ -21,6 +21,8 @@ An internal digest of food-related WTO SPS and TBT notifications, summarised in 
 
 The finished HTML files are self-contained (fonts and data embedded) and open without a server.
 
+Editorial rules (e.g. which countries may lead an issue's headline) are in `EDITORIAL.md`.
+
 ## How an issue is made
 
 1. **Fetch** — `scripts/fetch.py` pulls all SPS and TBT notifications distributed in a period from the WTO ePing API.
