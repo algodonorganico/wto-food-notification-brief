@@ -17,8 +17,8 @@
   },
   "note": {
    "headline": "조류인플루엔자 수입 중단이 남미로 번진 4월",
-   "subtitle": "2026년 4월 배포분 · 식품 관련 통보 207건",
-   "lead": "4월 식품 관련 통보 207건에서 눈여겨볼 흐름은 다섯 가지입니다.",
+   "subtitle": "2026년 4월 배포분 · 식품 관련 통보 206건",
+   "lead": "4월 식품 관련 통보 206건에서 눈여겨볼 흐름은 다섯 가지입니다.",
    "themes": [
     {
      "title": "우리나라와 직접 관련된 통보가 여럿 나왔습니다",
@@ -680,27 +680,6 @@
     "tags": [
      "기구·용기"
     ]
-   },
-   {
-    "sym": "G/SPS/N/EGY/180",
-    "more": 0,
-    "area": "SPS",
-    "group": "식품안전",
-    "date": "2026-04-16",
-    "member": "이집트",
-    "type": "정규통보",
-    "topic": "담배",
-    "ko": "전자담배 액상 일반요건 이집트 표준안(ES 8205-1)",
-    "orig": "Draft of the Egyptian Standard “ES 8205-1 General requirements for traditional cigarette alternatives - Part:1 Electronic Cigarettes – e-Liquid, (partial amendment in 1 page, in Arabic)”",
-    "products": "Tobacco, tobacco products and related equipment (ICS code(s): 65.160)",
-    "hs": "",
-    "deadline": "2026-06-15",
-    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NEGY180.docx",
-    "note": "",
-    "desc": "This draft standard includes partial amendment of the Egyptian Standard “ES 8205-1 General requirements for traditional cigarette alternatives - Part:1 Electronic Cigarettes – e-Liquid” (partial amendment in 1 page, in Arabic).Worth mentioning is that this standard has been partially amended as follows:Item No. 3/6 to be (The volume of liquid in the cartridge (clause 2/4) that contains the e-liquid and is intended for single use and to be fitted on its own heating device shall not exceed 20 ml).Item No. 3/7 to be (The capacity of the e-liquid container integrated within the same product shall not exceed 20 ml).Producers and importers are kept informed of any amendments in the Egyptian Standard through the publication of administrative orders in the official gazette.",
-    "adopt": "To be determined.",
-    "eif": "To be determined.",
-    "tags": []
    },
    {
     "sym": "G/SPS/N/USA/3567",
@@ -4859,6 +4838,7 @@
    "TBT는 ICS 67번대(식품기술), ePing 키워드 \"Food standards\", HS 1~24류(식품) 중 하나에 해당하는 건을 고른 뒤 Claude가 원문을 읽고 가감(담당자 검토 전 초안)",
    "SPS와 같은 문서를 TBT로도 낸 경우 TBT 쪽을 빼고 SPS 건 비고에 표시",
    "사료·사료첨가물은 동물위생으로 분류",
+   "SPS 통보라도 담배·전자담배 등 식품이 아닌 제품은 제외",
    "TBT 추가: G/TBT/N/IDN/186 — 후보 신호는 없으나 식품 관련",
    "TBT 제외: G/TBT/N/BDI/730 — SPS 통보 G/SPS/N/BDI/154와 같은 표준안(중복)",
    "TBT 제외: G/TBT/N/BDI/731 — SPS 통보 G/SPS/N/BDI/152와 같은 표준안(중복)",
@@ -4887,7 +4867,8 @@
    "TBT 제외: G/TBT/N/POL/7 — 담배 규제법 개정안 — 식품 아님",
    "TBT 제외: G/TBT/N/RWA/1376 — 송어 배합사료 규격 — 식품 아님",
    "TBT 제외: G/TBT/N/RWA/1377 — 어류 사료 프리믹스 규격 — 식품 아님",
-   "TBT 제외: G/TBT/N/BRA/1294/Add.3 — 계량기·포장제품 법정계량 규제 일정 — 식품 특정 아님"
+   "TBT 제외: G/TBT/N/BRA/1294/Add.3 — 계량기·포장제품 법정계량 규제 일정 — 식품 특정 아님",
+   "SPS 제외: G/SPS/N/EGY/180 — 전자담배 액상 표준안 — 담배 제품, 식품 아님"
   ],
   "seq": 1
  }

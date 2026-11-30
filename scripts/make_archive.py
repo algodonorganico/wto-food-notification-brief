@@ -90,6 +90,8 @@ def build_month(m, label, f, t):
                 c = W[k]; grp, topic, ko, note = c['group'], c['topic'], c['ko'], c.get('note', '')
                 if n == 'tbt' and short in tbt['EXCL']:
                     continue
+            elif n == 'sps' and short in sps.get('EXCL', {}):
+                continue   # SPS 중 식품이 아닌 통보(담배 등)
             elif k in cur:
                 v = cur[k]; grp, topic, ko = v[0], v[1], v[2]; note = v[3] if len(v) > 3 else ''
             else:
@@ -114,6 +116,7 @@ def build_month(m, label, f, t):
     miss = [k for k in cur if k not in have]
     assert not miss, miss
     excl = {('G/TBT/N/' + k): v for k, v in tbt['EXCL'].items() if ('G/TBT/N/' + k) in groups['tbt']}
+    excl.update({('G/SPS/N/' + k): v for k, v in sps.get('EXCL', {}).items() if ('G/SPS/N/' + k) in groups['sps']})
     return {
         'id': f'2026-{m}', 'kind': 'monthly', 'badge': label, 'label': f'2026년 {int(m)}월호' if m.isdigit() else m, 'edition': '시범 월간호',
         'published': NOTES[m]['published'], 'from': f, 'to': t, 'fetched': '2026-11-06', 'raw': raw, 'note': NOTES[m]['note'],
@@ -122,9 +125,10 @@ def build_month(m, label, f, t):
                      '여러 회원국이 같은 문서로 낸 공동 통보는 1건으로 병합',
                      'TBT는 ICS 67번대(식품기술), ePing 키워드 "Food standards", HS 1~24류(식품) 중 하나에 해당하는 건을 고른 뒤 Claude가 원문을 읽고 가감(담당자 검토 전 초안)',
                      'SPS와 같은 문서를 TBT로도 낸 경우 TBT 쪽을 빼고 SPS 건 비고에 표시',
-                     '사료·사료첨가물은 동물위생으로 분류']
+                     '사료·사료첨가물은 동물위생으로 분류',
+                     'SPS 통보라도 담배·전자담배 등 식품이 아닌 제품은 제외']
                     + [f'TBT 추가: {k} — 후보 신호는 없으나 식품 관련' for k in ['G/TBT/N/' + a for a in tbt.get('ADD', {})]]
-                    + [f'TBT 제외: {k} — {v}' for k, v in excl.items()],
+                    + [f"{'SPS' if '/SPS/' in k else 'TBT'} 제외: {k} — {v}" for k, v in excl.items()],
     }
 
 

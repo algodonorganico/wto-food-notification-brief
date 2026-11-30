@@ -4277,6 +4277,7 @@
    "TBT는 ICS 67번대(식품기술), ePing 키워드 \"Food standards\", HS 1~24류(식품) 중 하나에 해당하는 건을 고른 뒤 Claude가 원문을 읽고 가감(담당자 검토 전 초안)",
    "SPS와 같은 문서를 TBT로도 낸 경우 TBT 쪽을 빼고 SPS 건 비고에 표시",
    "사료·사료첨가물은 동물위생으로 분류",
+   "SPS 통보라도 담배·전자담배 등 식품이 아닌 제품은 제외",
    "TBT 추가: G/TBT/N/CHN/1413/Add.1 — 후보 신호는 없으나 식품 관련",
    "TBT 제외: G/TBT/N/ARE/715 — SPS 통보 G/SPS/N/ARE/325와 같은 규정(중복)",
    "TBT 제외: G/TBT/N/ARE/716 — SPS 통보 G/SPS/N/ARE/324와 같은 규정(중복)",
@@ -4328,8 +4329,8 @@
   },
   "note": {
    "headline": "농약 잔류기준과 걸프 식품 규정이 몰린 10월",
-   "subtitle": "2026년 10월 배포분 · 식품 관련 통보 164건",
-   "lead": "10월 식품 관련 통보 164건에서 눈여겨볼 흐름은 네 가지입니다.",
+   "subtitle": "2026년 10월 배포분 · 식품 관련 통보 163건",
+   "lead": "10월 식품 관련 통보 163건에서 눈여겨볼 흐름은 네 가지입니다.",
    "themes": [
     {
      "title": "농약 잔류허용기준 통보가 여러 나라에서 나왔습니다",
@@ -4728,27 +4729,6 @@
     "tags": [
      "품질규격"
     ]
-   },
-   {
-    "sym": "G/SPS/N/EGY/180/Add.1",
-    "more": 0,
-    "area": "SPS",
-    "group": "식품안전",
-    "date": "2026-10-07",
-    "member": "이집트",
-    "type": "추가통보",
-    "topic": "담배",
-    "ko": "전자담배 액상 이집트 표준(ES 8205-1) 준수 6개월 경과기간 부여(장관령 209/2026)",
-    "orig": "Tobacco, tobacco products",
-    "products": "Tobacco, tobacco products and related equipment (ICS code(s): 65.160)",
-    "hs": "",
-    "deadline": "2026-12-06",
-    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NEGY180A1.docx",
-    "note": "",
-    "desc": "This addendum concerns the notification of the Ministerial Decree No. 209 /2026 (2 pages, in Arabic) that gives the producers and importers a six-month transitional period to abide by the Egyptian Standard ES 8205-1 \"General requirements for traditional cigarette alternatives – Part 1: Electronic Cigarettes – e- Liquid\" (12 pages, in Arabic) (partial amendment in 1 page, in Arabic).It should be noted that the draft of this Standard was formerly notified in G/SPS/N/EGY/180, dated 16 April 2026.Worth mentioning is that this standard has been partially amended as follows:Item No.3/6 to be: (The volume of liquid in the cartridge (clause 2/4) that contains the e-liquid and is intended for single use and to be fitted on its own heating device shall not exceed 20 ml).Item No.3/7 to be: (The capacity of the e-liquid container integrated within the same product shall not exceed 20 ml).Producers and importers are kept informed of any amendments in the Egyptian standards through the publication of administrative orders in the official gazette.Date of adoption: 21 September 2026.Date of entry into force: The day following the date of publication in the official gazette.",
-    "adopt": "",
-    "eif": "",
-    "tags": []
    },
    {
     "sym": "G/SPS/N/EGY/185",
@@ -8165,6 +8145,7 @@
    "TBT는 ICS 67번대(식품기술), ePing 키워드 \"Food standards\", HS 1~24류(식품) 중 하나에 해당하는 건을 고른 뒤 Claude가 원문을 읽고 가감(담당자 검토 전 초안)",
    "SPS와 같은 문서를 TBT로도 낸 경우 TBT 쪽을 빼고 SPS 건 비고에 표시",
    "사료·사료첨가물은 동물위생으로 분류",
+   "SPS 통보라도 담배·전자담배 등 식품이 아닌 제품은 제외",
    "TBT 추가: G/TBT/N/EU/1247 — 후보 신호는 없으나 식품 관련",
    "TBT 추가: G/TBT/N/NIC/174/Add.1 — 후보 신호는 없으나 식품 관련",
    "TBT 제외: G/TBT/N/ARE/719 — SPS 통보 G/SPS/N/ARE/328과 같은 규정(중복)",
@@ -8197,7 +8178,8 @@
    "TBT 제외: G/TBT/N/USA/2219/Rev.1 — 재생연료 기준 — HS 코드로 후보에 포함, 식품 아님",
    "TBT 제외: G/TBT/N/THA/828 — SPS 통보 G/SPS/N/THA/816과 같은 개정안(중복)",
    "TBT 제외: G/TBT/N/THA/829 — SPS 통보 G/SPS/N/THA/817과 같은 개정안(중복)",
-   "TBT 제외: G/TBT/N/UKR/422 — 주류·담배 전자 추적제 도입 연기 세법 개정 — 식품안전 관련성 낮음"
+   "TBT 제외: G/TBT/N/UKR/422 — 주류·담배 전자 추적제 도입 연기 세법 개정 — 식품안전 관련성 낮음",
+   "SPS 제외: G/SPS/N/EGY/180/Add.1 — 전자담배 액상 표준 경과기간 — 담배 제품, 식품 아님"
   ],
   "seq": 2
  },
@@ -10566,6 +10548,7 @@
    "TBT는 ICS 67번대(식품기술), ePing 키워드 \"Food standards\", HS 1~24류(식품) 중 하나에 해당하는 건을 고른 뒤 Claude가 원문을 읽고 가감(담당자 검토 전 초안)",
    "SPS와 같은 문서를 TBT로도 낸 경우 TBT 쪽을 빼고 SPS 건 비고에 표시",
    "사료·사료첨가물은 동물위생으로 분류",
+   "SPS 통보라도 담배·전자담배 등 식품이 아닌 제품은 제외",
    "TBT 추가: G/TBT/N/IDN/131/Add.3 — 후보 신호는 없으나 식품 관련",
    "TBT 추가: G/TBT/N/GBR/124/Add.1 — 후보 신호는 없으나 식품 관련",
    "TBT 제외: G/TBT/N/IND/442 — SPS 통보 G/SPS/N/IND/360과 같은 개정안(중복)",
@@ -12055,6 +12038,7 @@
    "TBT는 ICS 67번대(식품기술), ePing 키워드 \"Food standards\", HS 1~24류(식품) 중 하나에 해당하는 건을 고른 뒤 Claude가 원문을 읽고 가감(담당자 검토 전 초안)",
    "SPS와 같은 문서를 TBT로도 낸 경우 TBT 쪽을 빼고 SPS 건 비고에 표시",
    "사료·사료첨가물은 동물위생으로 분류",
+   "SPS 통보라도 담배·전자담배 등 식품이 아닌 제품은 제외",
    "TBT 제외: G/TBT/N/VNM/441/Rev.1 — SPS 통보 G/SPS/N/VNM/187/Add.2와 같은 식품안전법 개정안(중복)",
    "TBT 제외: G/TBT/N/TZA/1693 — SPS 통보 G/SPS/N/TZA/553과 같은 표준안(중복)",
    "TBT 제외: G/TBT/N/TZA/1694 — SPS 통보 G/SPS/N/TZA/554와 같은 표준안(중복)",
@@ -13978,6 +13962,7 @@
    "TBT는 ICS 67번대(식품기술), ePing 키워드 \"Food standards\", HS 1~24류(식품) 중 하나에 해당하는 건을 고른 뒤 Claude가 원문을 읽고 가감(담당자 검토 전 초안)",
    "SPS와 같은 문서를 TBT로도 낸 경우 TBT 쪽을 빼고 SPS 건 비고에 표시",
    "사료·사료첨가물은 동물위생으로 분류",
+   "SPS 통보라도 담배·전자담배 등 식품이 아닌 제품은 제외",
    "TBT 제외: G/TBT/N/SLV/246 — SPS 통보 G/SPS/N/SLV/155와 같은 규칙안(중복)",
    "TBT 제외: G/TBT/N/UGA/2464 — SPS 통보 G/SPS/N/UGA/494와 같은 표준안(중복)",
    "TBT 제외: G/TBT/N/KEN/2151 — SPS 통보 G/SPS/N/KEN/384와 같은 표준안(중복)",
@@ -14004,7 +13989,7 @@
   },
   "note": {
    "headline": "베트남 식품안전법 전부개정안 새 초안 통보(의견 2027.1.22), 태국은 포장식품 표시 고시 시행",
-   "subtitle": "2026년 11월 23일~29일 배포분 · 식품 관련 통보 35건",
+   "subtitle": "2026년 11월 23일~29일 배포분 · 식품 관련 통보 32건",
    "lead": "",
    "themes": [
     {
@@ -14187,69 +14172,6 @@
     "tags": [
      "GMO"
     ]
-   },
-   {
-    "sym": "G/SPS/N/TZA/556",
-    "more": 0,
-    "area": "SPS",
-    "group": "식품안전",
-    "date": "2026-11-26",
-    "member": "탄자니아",
-    "type": "정규통보",
-    "topic": "담배",
-    "ko": "전자담배 탄자니아 표준안",
-    "orig": "AFDC 20 (3834) DTZS, Electronic cigarettes (e-cigarettes) – Specification, First edition",
-    "products": "Electronic cigarettes and similar personal electric vaporizing devices (HS code(s): 854340); Pesticides and other agrochemicals in general (ICS code(s): 65.100.01)",
-    "hs": "854340",
-    "deadline": "2027-01-25",
-    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NTZA556.docx",
-    "note": "식품 관련성 낮음 / 같은 표준안을 TBT로도 통보(G/TBT/N/TZA/1710)",
-    "desc": "This Tanzania Standard specifies requirements, methods of sampling and testing for Electronic cigarette intended for human consumption.Note: This Tanzania Standard was also notified under TBT committee.",
-    "adopt": "To be determined.",
-    "eif": "To be determined and notified.",
-    "tags": []
-   },
-   {
-    "sym": "G/SPS/N/TZA/557",
-    "more": 0,
-    "area": "SPS",
-    "group": "식품안전",
-    "date": "2026-11-26",
-    "member": "탄자니아",
-    "type": "정규통보",
-    "topic": "담배",
-    "ko": "가공 잎담배 탄자니아 표준안",
-    "orig": "AFDC 20 (4812) DTZS, Processed Tobacco Leaves — Specification, First Edition",
-    "products": "Tobacco, partly or wholly stemmed or stripped, otherwise unmanufactured (HS code(s): 240120); Pesticides and other agrochemicals in general (ICS code(s): 65.100.01)",
-    "hs": "240120",
-    "deadline": "2027-01-25",
-    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NTZA557.docx",
-    "note": "식품 관련성 낮음 / 같은 표준안을 TBT로도 통보(G/TBT/N/TZA/1711)",
-    "desc": "This Tanzania standard specifies the requirements, sampling and methods of testing for processed tobacco leaves (dry leaf tobacco) and its byproducts intended for trade, or manufacturing. Does not apply to finished tobacco products.Note: This Draft Tanzania Standard was also notified under TBT committee.",
-    "adopt": "To be determined and notified.",
-    "eif": "To be determined.",
-    "tags": []
-   },
-   {
-    "sym": "G/SPS/N/TZA/558",
-    "more": 0,
-    "area": "SPS",
-    "group": "식품안전",
-    "date": "2026-11-26",
-    "member": "탄자니아",
-    "type": "정규통보",
-    "topic": "담배",
-    "ko": "가향 담배(시샤) 탄자니아 표준안",
-    "orig": "AFDC 20 (3833) DTZS, Flavoured Tobacco (Shisha) - Specification, First Edition",
-    "products": "Smoking tobacco, whether or not containing tobacco substitutes in any proportion (excl. water-pipe tobacco containing tobacco) (HS code(s): 240319); Tobacco, tobacco products and related equipment (ICS code(s): 65.160)",
-    "hs": "240319",
-    "deadline": "2027-01-25",
-    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NTZA558.docx",
-    "note": "식품 관련성 낮음 / 같은 표준안을 TBT로도 통보(G/TBT/N/TZA/1712)",
-    "desc": "This Tanzania Standard specifies requirements and methods of sampling and testing flavoured tobacco (Shisha) intended for human consumption.Note: This Draft Tanzania Standard was also notified under TBT committee.",
-    "adopt": "To be determined and notified.",
-    "eif": "To be determined.",
-    "tags": []
    },
    {
     "sym": "G/SPS/N/BRA/2560",
@@ -14857,13 +14779,17 @@
    "TBT는 ICS 67번대(식품기술), ePing 키워드 \"Food standards\", HS 1~24류(식품) 중 하나에 해당하는 건을 고른 뒤 Claude가 원문을 읽고 가감(담당자 검토 전 초안)",
    "SPS와 같은 문서를 TBT로도 낸 경우 TBT 쪽을 빼고 SPS 건 비고에 표시",
    "사료·사료첨가물은 동물위생으로 분류",
+   "SPS 통보라도 담배·전자담배 등 식품이 아닌 제품은 제외",
    "TBT 추가: G/TBT/N/EU/1256 — 후보 신호는 없으나 식품 관련",
    "TBT 제외: G/TBT/N/THA/799/Add.1 — SPS 통보 G/SPS/N/THA/805/Add.1과 같은 고시(중복)",
    "TBT 제외: G/TBT/N/VNM/464 — SPS 통보 G/SPS/N/VNM/199와 같은 법률안(중복)",
    "TBT 제외: G/TBT/N/GBR/128 — SPS 통보 G/SPS/N/GBR/139와 같은 영국-EU SPS 협정 이행 안내(중복)",
-   "TBT 제외: G/TBT/N/TZA/1710 — SPS 통보 G/SPS/N/TZA/556과 같은 표준안(중복), 담배 제품",
-   "TBT 제외: G/TBT/N/TZA/1711 — SPS 통보 G/SPS/N/TZA/557과 같은 표준안(중복), 담배 제품",
-   "TBT 제외: G/TBT/N/TZA/1712 — SPS 통보 G/SPS/N/TZA/558과 같은 표준안(중복), 담배 제품"
+   "TBT 제외: G/TBT/N/TZA/1710 — 담배 제품, 식품 아님 (SPS G/SPS/N/TZA/556과 같은 표준안)",
+   "TBT 제외: G/TBT/N/TZA/1711 — 담배 제품, 식품 아님 (SPS G/SPS/N/TZA/557과 같은 표준안)",
+   "TBT 제외: G/TBT/N/TZA/1712 — 담배 제품, 식품 아님 (SPS G/SPS/N/TZA/558과 같은 표준안)",
+   "SPS 제외: G/SPS/N/TZA/556 — 전자담배 표준안 — 담배 제품, 식품 아님",
+   "SPS 제외: G/SPS/N/TZA/557 — 가공 잎담배 표준안 — 담배 제품, 식품 아님",
+   "SPS 제외: G/SPS/N/TZA/558 — 가향 담배(시샤) 표준안 — 담배 제품, 식품 아님"
   ],
   "seq": 7
  }

@@ -12,15 +12,12 @@ EXCL = {
 'THA/799/Add.1': 'SPS 통보 G/SPS/N/THA/805/Add.1과 같은 고시(중복)',
 'VNM/464': 'SPS 통보 G/SPS/N/VNM/199와 같은 법률안(중복)',
 'GBR/128': 'SPS 통보 G/SPS/N/GBR/139와 같은 영국-EU SPS 협정 이행 안내(중복)',
-'TZA/1710': 'SPS 통보 G/SPS/N/TZA/556과 같은 표준안(중복), 담배 제품',
-'TZA/1711': 'SPS 통보 G/SPS/N/TZA/557과 같은 표준안(중복), 담배 제품',
-'TZA/1712': 'SPS 통보 G/SPS/N/TZA/558과 같은 표준안(중복), 담배 제품',
+'TZA/1710': '담배 제품, 식품 아님 (SPS G/SPS/N/TZA/556과 같은 표준안)',
+'TZA/1711': '담배 제품, 식품 아님 (SPS G/SPS/N/TZA/557과 같은 표준안)',
+'TZA/1712': '담배 제품, 식품 아님 (SPS G/SPS/N/TZA/558과 같은 표준안)',
 }
 SPS_NOTE = {
 'THA/805/Add.1': '같은 고시를 TBT로도 통보(G/TBT/N/THA/799/Add.1)',
 'VNM/199': '같은 법률안을 TBT로도 통보(G/TBT/N/VNM/464)',
 'GBR/139': '같은 내용을 TBT로도 통보(G/TBT/N/GBR/128)',
-'TZA/556': '같은 표준안을 TBT로도 통보(G/TBT/N/TZA/1710)',
-'TZA/557': '같은 표준안을 TBT로도 통보(G/TBT/N/TZA/1711)',
-'TZA/558': '같은 표준안을 TBT로도 통보(G/TBT/N/TZA/1712)',
 }
