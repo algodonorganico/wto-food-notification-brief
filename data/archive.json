@@ -14792,5 +14792,715 @@
    "SPS 제외: G/SPS/N/TZA/558 — 가향 담배(시샤) 표준안 — 담배 제품, 식품 아님"
   ],
   "seq": 7
+ },
+ {
+  "id": "2026-11-w6",
+  "kind": "weekly",
+  "badge": "No. 08",
+  "label": "2026.11.30~12.06",
+  "edition": "",
+  "published": "2026-12-07",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "fetched": "2026-12-07",
+  "raw": {
+   "spsRows": 23,
+   "tbtRows": 38,
+   "spsUnique": 23,
+   "tbtUnique": 33
+  },
+  "note": {
+   "headline": "스위스, 식품접촉물질 비스페놀 규제 강화·오염물질 기준 전면 개정 등 식품 법령 4건 개정 추진",
+   "subtitle": "2026년 11월 30일~12월 6일 배포분 · 식품 관련 통보 27건",
+   "lead": "",
+   "themes": [
+    {
+     "title": "스위스가 식품 법령 4건의 개정안을 한꺼번에 통보했습니다",
+     "text": "식품접촉 물질·제품령은 비스페놀 A 등 비스페놀류의 사용 제한을 EU 규정 (EU) 2024/3190에 맞춰 강화합니다. 오염물질 최대기준령은 ALARA 원칙에 따라 전면 개정됩니다. 이 밖에 GMO로 발효 생산한 가공보조제의 정의를 명확히 하고, 동물성 식품령에 육류 건식 숙성 요건 등을 신설합니다. 의견 제출 기한은 2027년 1월 31일(동물성 식품령은 2월 2일)입니다.",
+     "syms": [
+      "G/SPS/N/CHE/107",
+      "G/SPS/N/CHE/108",
+      "G/SPS/N/CHE/106",
+      "G/SPS/N/CHE/109"
+     ]
+    },
+    {
+     "title": "우리나라가 「식품의 기준 및 규격」 개정 행정예고 2건을 통보했습니다",
+     "text": "스틱형 젤리의 폭 기준과 정제·캡슐 형태 식품의 제조·가공기준을 개정하는 내용입니다. 의견 제출 기한은 2027년 1월 31일입니다.",
+     "syms": [
+      "G/SPS/N/KOR/856",
+      "G/SPS/N/KOR/857"
+     ]
+    },
+    {
+     "title": "태국이 묶음 포장식품 표시 고시를 별도로 공포했습니다",
+     "text": "선물 세트처럼 여러 식품을 한 용기에 담은 경우 바깥 용기에 각 식품의 이름과 소비기한 또는 품질유지기한을 태국어로 표시하도록 하는 보건부 고시 제475호입니다. 앞서 통보된 포장식품 표시 개정안(G/SPS/N/THA/805)에서 분리해 공포했고, 2010년 고시는 폐지됩니다.",
+     "syms": [
+      "G/SPS/N/THA/820"
+     ]
+    },
+    {
+     "title": "이스라엘이 영유아식 3-MCPD·푸란류 기준을 EU에 맞춰 바꿉니다",
+     "text": "EU 규정 (EU) 2023/915를 준용하는 오염물질 기준에 영유아식의 3-MCPD·글리시딜에스테르 기준 강화((EU) 2026/1825)와 푸란류 기준 신설((EU) 2026/1890) 등을 반영하는 개정안입니다.",
+     "syms": [
+      "G/SPS/N/ISR/18"
+     ]
+    },
+    {
+     "title": "모로코가 유제품·꿀 관련 법령안을 통보했습니다",
+     "text": "우유·유제품 품질·위생 시행령안, 유제품 디저트 소비기한 개정안, 수입 꿀 원산지 표시와 ‘순수 꿀’ 등 표시 금지를 담은 꿀 시행령 개정안입니다. 콜롬비아는 인체 의료상 중요 항균제를 함유한 동물용의약품의 사용 등을 금지했습니다.",
+     "syms": [
+      "G/SPS/N/MAR/126",
+      "G/SPS/N/MAR/127",
+      "G/SPS/N/MAR/128",
+      "G/SPS/N/COL/427/Add.1"
+     ]
+    }
+   ]
+  },
+  "top": [],
+  "items": [
+   {
+    "sym": "G/SPS/N/GBR/140",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-11-30",
+    "member": "영국",
+    "type": "정규통보",
+    "topic": "농약 잔류허용기준",
+    "ko": "클로르메콰트 귀리 잔류허용기준 상향(15→30 mg/kg)",
+    "orig": "New GB MRLs for chlormequat amending the GB MRL Statutory Register",
+    "products": "Oat (0500050) * For reference, the full list of GB commodity codes is set out in Part 1 of the GB pesticides Maximum Residue Level Statutory Register – see link",
+    "hs": "",
+    "deadline": null,
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NGBR140.docx",
+    "note": "",
+    "desc": "Chlormequat is an approved active substance in Great Britain (GB). An application was received by the Health and Safety Executive (HSE) requesting a new MRL for chlormequat in/on oats.Following assessment, a new MRL has been adopted to support continued authorization of approved plant protection products in GB:Oat: to be raised from 15.0 mg/kg to 30 mg/kg.The Evaluation Report/Reasoned Opinion supporting the new MRLs is available at the following link: The evaluation of a new MRL for chlormequat in or on oats.pdfThe residue levels arising in food from the notified uses result in consumer exposures below the toxicological reference values. As the residue levels exceed the current MRLs in force, a new MRL has been adopted.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "잔류농약"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/ISR/18",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-11-30",
+    "member": "이스라엘",
+    "type": "정규통보",
+    "topic": "오염물질",
+    "ko": "식품 오염물질 기준(EU 2023/915 준용) 개정 고시안 — 영유아식 3-MCPD·글리시딜에스테르 기준 강화, 푸란류 기준 신설 등 EU 개정 반영",
+    "orig": "Public Health Protection Notice (Food) (Application of Changes to the Annex to European Union Directives) (Regulation EC 2023/915 - Certain Contaminants in Food) (Amendment), 5786-2026",
+    "products": "Homogenized prepared meat, offal, blood or insects, put up for retail sale as infant food or for dietetic purposes, in containers of",
+    "hs": "160210, 160220, 16023, 160249, 160250, 160290, 190110, 190190, 200510, 200710, 210420",
+    "deadline": "2027-01-29",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NISR18.docx",
+    "note": "",
+    "desc": "Regulation (EU) 2023/915 of the European Commission of 25 April 2023 regarding maximum levels of certain contaminants in food, cancelling Regulation (EC) No. 1881/2006, was adopted in Israel within the framework of Amendment No. 10 to the Public Health Protection (Food) Law, 5776-2015 (hereinafter – the Law / the Food Law), and appears in Item 1 of Appendix II A to the Law. This Regulation replaced European Union Regulation No. 1881/2006 on setting maximum levels for certain contaminants in food of 19 December 2006 (hereinafter – Regulation 1881/2006), which was adopted under the Economic Plan Law (Legislative Amendments for the Implementation of Economic Policy for the Budget Years 2021 and 2022), 5782-2021, through an indirect amendment to the Food Law (Amendment No. 3). This regulation was applied in Israel on 1 January 2023 but was not fully applied. The exceptions to the adoption of Regulation 2023/915 appear in Column A of Item 1 of Appendix II A, in addition to the exceptions stated in Section 3A(a1) to (a5) of the Law.To date, an order and a notice have been published in the Official Gazette (Reshumot), which included changes made in the European Union to Regulation 2023/915 and applied in Israel, and which were implemented in Israel, with the most recent published on 24 December 2025. being the Public Health Protection Notice (Food) (Application of Changes to the Annex to European Union Directives) (Regulation 2023/915 – Certain Contaminants in Food), 5786–2025, signed by the director of Food and Cosmetics. Regulatory administration (FCA) at the Ministry of Health. The latest updated consolidated version, that was adopted and published on the Food Service website following the publication of the aforementioned notice, is the version valid in European legislation as it stood on 8 October 2025.It is now proposed to apply in Israel the made in the European Union to Annex I of Regulation 2023/915, as detailed further below, without modifications, conditions, exceptions, or expansions, while integrating them into the text of Regulation 2023/915, as adopted today. The essence of the changes regards the establishment of new maximum levels for 3-MCPD and its esters in food for infants and young children and in oils and fats intended for their production, as well as the establishment, for the first time, of maximum levels for the sum of furan, 2-methylfuran, and 3-methylfuran in processed cereal-based food and in food for infants and young children. It is ",
+    "adopt": "To be determined.",
+    "eif": "Item 8 (Commission Regulation (EU) 2026/1825 of 29 July 2026 amending Regulation (EU) 2023/915 as regards maximum levels of 3-monochloropropanediol (MCPD-3), MCPD-3 fatty acid esters and glycidyl fatty acid esters in certain foods) - 15 April 2027. Item 9 (Commission Regulation (EU) 2026/1890 of 29 July 2026 amending Regulation (EU) 2023/915 as regards maximum levels of the sum of furan, 2-methylfuran and 3-methylfuran in processed cereal-based food for infants and young children and in baby food) - 1 January 2028.",
+    "tags": [
+     "오염물질"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/COL/427/Add.1",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-01",
+    "member": "콜롬비아",
+    "type": "추가통보",
+    "topic": "동물용의약품",
+    "ko": "인체 의료상 중요 항균제 함유 동물용의약품 수입·생산·등록·판매·사용 금지 결의(ICA 제00023101호, 2026.11.25) 채택",
+    "orig": "Resolución ICA No. 00023101 del 25 de noviembre de 2026 \"Por medio de la cual se prohíbe la importación, producción, registro, comercialización y uso de medicamentos veterinarios que contengan antimicrobianos de importancia crítica en medicina humana, y se establecen disposiciones relacionadas con el rotulado para la comercialización de los demás medicamentos antimicrobianos de uso veterinario en el territorio nacional\" (Resolution ICA No. 00023101, of 25 November 2026, prohibiting the importation, production, registration, marketing and use of drugs containing antimicrobials of critical impor",
+    "products": "Antimicrobial drugs for veterinary use (HS code(s): 300310; 300320; 300410; 300420)",
+    "hs": "300310, 300320, 300390, 300410, 300420, 300490",
+    "deadline": null,
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NCOL427A1.docx",
+    "note": "",
+    "desc": "Resolución ICA No. 00023101 del 25 de noviembre de 2026 \"Por medio de la cual se prohíbe la importación, producción, registro, comercialización y uso de medicamentos veterinarios que contengan antimicrobianos de importancia crítica en medicina humana, y se establecen disposiciones relacionadas con el rotulado para la comercialización de los demás medicamentos antimicrobianos de uso veterinario en el territorio nacional\" (Resolution ICA No. 00023101, of 25 November 2026, prohibiting the importation, production, registration, marketing and use of drugs containing antimicrobials of critical importance in human medicine, and establishing provisions concerning labelling for the marketing, in the national territory, of other antimicrobial drugs for veterinary use)The Republic of Colombia notifies the issuance of Resolution ICA No. 00023101, of 25 November 2026, prohibiting the importation, production, registration, marketing and use of drugs containing antimicrobials of critical importance in human medicine, and establishing provisions concerning labelling for the marketing, in the national territory, of other antimicrobial drugs for veterinary use, the objective of which is to prohibit the importation, production, registration, marketing and use of drugs containing antimicrobials of critical importance in human medicine, and to issue provisions concerning labelling for the marketing, in the national territory, of other antimicrobial drugs for veterinary use, and which shall apply to all natural and legal persons who produce, contract manufacture, import, market and/or use this product in the national territory.The Resolution was published in Official Journal No. 53.701 on 28 September 2026, and entered into force the same day.https://www.ica.gov.co/getattachment/249ef01e-e2c0-4a6f-a1b8-6f2b406d5c5a/2026R000023101.aspxhttps://members.wto.org/crnattachments/2026/SPS/COL/26_06267_00_s.pdf",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "동물용의약품"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/THA/820",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-01",
+    "member": "태국",
+    "type": "정규통보",
+    "topic": "표시",
+    "ko": "여러 식품을 한 용기에 담은 포장식품(선물 세트 등) 표시 보건부 고시(제475호) 공포 — 2010년 고시 폐지, THA/805 개정안에서 분리",
+    "orig": "MOPH Notification (No. 475) B.E. 2569, entitled “Labeling of food composed in a container”",
+    "products": "Pre-packaged foods (ICS code: 67.230), (Food composed in a container)",
+    "hs": "",
+    "deadline": null,
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NTHA820.docx",
+    "note": "같은 고시를 TBT로도 통보(G/TBT/N/THA/830)",
+    "desc": "The Ministry of Public Health (MOPH) has issued the Notification of the Ministry of Public Health regarding the Labeling of food composed in a container. The key provisions are as follows: Repeal of Previous Notification: The Notification of the Ministry of Public Health Re: Labeling of food composed in a container, dated 14 December B.E. 2553 (2010), shall be repealed.Labeling Requirements: Food consisting of more than one kind, or multiple units of the same kind, packed and wrapped together in a single container - either basket, box, bag, or any other kinds of container, where the labels of individual food items are partially visible, and which are intended for various occasions, such as gift sets, alms sets (Sangkhathan), or other similar purposes, shall bear a label in Thai language on the outer combined container. The label must be clearly visible and easily readable, containing at least the following information:(1) Name, type or kind of each unit of food packed;(2) Day/Month/Year of “expiration date” or “best-before date” of each food item, under (1), or a single expiry date or best-before date corresponding to the earliest date among all food items packed together may be indicated.Note: This measure was previously notified to WTO Members and subjected to comment period under the SPS/TBT Notifications (G/SPS/N/THA/805 and G/TBT/N/THA/799). It was subsequently separated and promulgated as an individual Notification.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "표시"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/CHE/106",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-02",
+    "member": "스위스",
+    "type": "정규통보",
+    "topic": "GMO",
+    "ko": "GMO로 발효 생산한 가공보조제 정의 개정안 — 최종 제품에 GMO DNA가 없으면 GMO로 보지 않도록 명확화(관련 3개 령 개정)",
+    "orig": "The issue is regulated in three different ordinances:Ordinance on foodstuffs and utility articlesOrdinance on genetically modified foodOrdinance on technical processes and technical processing aids for the treatment of foodstuffs.",
+    "products": "All food or processing aid produced in fermenters by genetically modified organism and then separated, cleaned and chemically defined. Usually these substances are used as processing aids.Additionally, the Ordinance on genetically modified food is amended to increase the level for the declaration of traces of unintentionally present GMO in food from 0.5% to 0.9%. All other conditions remain applic",
+    "hs": "",
+    "deadline": "2027-01-31",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NCHE106.docx",
+    "note": "",
+    "desc": "Up to now processing aids produced in fermenters by GMO and then separated, cleaned and defined were considered as GMO, even where no residual GMO-DNA was present in the final product. The amendment clarifies this situation by revising the relevant definition and introducing the necessary changes to the Ordinance on GMO Food and the Ordinance on Technological Processing Aids for the Treatment of Foodstuffs.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "첨가물",
+     "GMO"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/CHE/107",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-02",
+    "member": "스위스",
+    "type": "정규통보",
+    "topic": "기구·용기",
+    "ko": "식품접촉 물질·제품령 개정안 — 비스페놀 A 등 비스페놀류 사용 제한 강화(EU 2024/3190과 일치)",
+    "orig": "Ordinance on Materials and Articles Intended to Come into Contact with Foodstuffs",
+    "products": "All type of materials and articles intended to be in contact with food",
+    "hs": "290723",
+    "deadline": "2027-01-31",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NCHE107.docx",
+    "note": "",
+    "desc": "Bisphenol A (BPA) has been re-evaluated by the European Food Safety Authority (EFSA). This has shown that the current maximum levels for the substance in consumer goods result in exposure of the population far exceeding acceptable levels. Switzerland has reviewed these assessments and deemed them relevant to Switzerland as well. To ensure the protection of the Swiss population’s health, the use of BPA and other hazardous bisphenols and bisphenol derivatives in certain food-contact materials will therefore be subject to stricter regulation and harmonized with the provisions of Regulation (EU) 2024/3190. Requirements are defined for substances that are unintentionally present in materials used in the manufacture of plastics intended for food contact. They must meet high purity standards and must not possess any properties that are hazardous to health.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "기구·용기"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/CHE/108",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-02",
+    "member": "스위스",
+    "type": "정규통보",
+    "topic": "오염물질",
+    "ko": "식품 오염물질 최대기준령 전면 개정안(ALARA 원칙 적용)",
+    "orig": "Ordinance on maximum levels for certain contaminants in food",
+    "products": "Foodstuff",
+    "hs": "",
+    "deadline": "2027-01-31",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NCHE108.docx",
+    "note": "",
+    "desc": "The Regulation has been comprehensively revised to take account of the latest scientific findings and assessments. The maximum levels for contaminants are set as low as reasonably achievable through good agricultural, fisheries and manufacturing practices, taking into account the risk associated with the consumption of food. In the event of a potential health risk, the maximum levels for contaminants should be set as low as reasonably achievable (\"ALARA\" principle). This approach ensures that food business operators take measures to reduce contamination as far as possible, or to avoid it altogether, in order to protect public health.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "오염물질"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/KOR/856",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-02",
+    "member": "한국",
+    "type": "정규통보",
+    "topic": "기준·규격",
+    "ko": "「식품의 기준 및 규격」 개정 행정예고(제2026-578호) — 스틱형 젤리 폭 기준 개정",
+    "orig": "Proposed Amendments to the Standards and Specifications for Foods (Advance Notice No. 2026-578, 30 Nov 2026)",
+    "products": "Food products",
+    "hs": "3503",
+    "deadline": "2027-01-31",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKOR856.docx",
+    "note": "우리나라 통보",
+    "desc": "The proposed amendment seeks to: 1. Revise the width requirement for stick-shaped jelly products.",
+    "adopt": "To be determined.",
+    "eif": "To be determined.",
+    "tags": [
+     "한국 관련",
+     "품질규격"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/KOR/857",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-02",
+    "member": "한국",
+    "type": "정규통보",
+    "topic": "기준·규격",
+    "ko": "「식품의 기준 및 규격」 개정 행정예고(제2026-579호) — 정제·캡슐 형태 식품 제조·가공기준 개정",
+    "orig": "Proposed Amendments to the Standards and Specifications for Foods (Advance Notice No. 2026-579, 30 Nov 2026)",
+    "products": "Food products",
+    "hs": "",
+    "deadline": "2027-01-31",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKOR857.docx",
+    "note": "우리나라 통보",
+    "desc": "The proposed amendment seeks to: 1. Revise the manufacturing and processing standards for foods in tablet and capsule form.",
+    "adopt": "To be determined.",
+    "eif": "To be determined.",
+    "tags": [
+     "한국 관련",
+     "품질규격"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/MAR/122/Add.1",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-02",
+    "member": "모로코",
+    "type": "추가통보",
+    "topic": "품질규격",
+    "ko": "시판 소스류 명칭·특성 고시(제356-25호) 개정 고시 채택",
+    "orig": "Projet d'arrêté du ministre de l'agriculture, de la pêche maritime, du développement rural et des eaux et forêts modifiant et complétant l'arrêté No. 356-25 du 12 chaabane 1446 (11 février 2025) fixant les dénominations et les caractéristiques des sauces commercialisées",
+    "products": "Sauces commercialisées",
+    "hs": "2103",
+    "deadline": null,
+    "link": null,
+    "note": "",
+    "desc": "Adoption de l'arrêté du ministre de l'agriculture, de la pêche maritime, du développement rural et des eaux et forêts modifiant et complétant l'arrêté No. 356-25 du 12 chaabane 1446 (11 février 2025) fixant les dénominations et les caractéristiques des sauces commercialisées.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "품질규격"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/MAR/126",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-02",
+    "member": "모로코",
+    "type": "정규통보",
+    "topic": "유제품 품질·위생",
+    "ko": "우유 및 유제품 품질·위생 시행령안",
+    "orig": "Projet de décret relatif à la qualité et la sécurité sanitaire du lait et des produits laitiers",
+    "products": "Lait et produits laitiers",
+    "hs": "04",
+    "deadline": "2027-01-31",
+    "link": null,
+    "note": "",
+    "desc": "Le présent projet de décret vise à:définir les principales catégories de produits laitiers;fixer les conditions sanitaires et hygiéniques applicables à la production primaire, à la collecte, au transport, au traitement et à la commercialisation du lait;définir les conditions spécifiques applicables à certains laits et produits laitiers notamment le lait en poudre et les produits laitiers traditionnels;définir les cas dans lesquels le lait et les produits laitiers sont reconnus altérés ou impropres à la consommation.",
+    "adopt": "À déterminer.",
+    "eif": "À déterminer.",
+    "tags": [
+     "품질규격",
+     "위생·시설"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/MAR/127",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-02",
+    "member": "모로코",
+    "type": "정규통보",
+    "topic": "소비기한",
+    "ko": "포장 저온살균 크림(유제품 디저트) 소비기한을 45일(6℃)로 정하는 공동고시 개정안",
+    "orig": "Arrêté conjoint du ministre de l'agriculture, de la pêche maritime et de la souveraineté alimentaire et du ministre de la santé et de la protection sociale modifiant l’arrêté conjoint du ministre de l'agriculture, de la pêche maritime, du développement rural et des eaux et forêts et du ministre de la santé et de la protection sociale No. 1289-22 du 9 chaoual 1443 (10 mai 2022) fixant la liste des produits microbiologiquement très périssables, leur date limite de consommation et la température de leur conservation",
+    "products": "Crèmes pasteurisées conditionnées: Desserts Lactés",
+    "hs": "04",
+    "deadline": "2027-01-31",
+    "link": null,
+    "note": "",
+    "desc": "L’arrêté conjoint du ministre de l'agriculture, de la pêche maritime, du développement rural et des eaux et forêts et du ministre de la santé et de la protection sociale No. 1289-22 du 9 chaoual 1443 (10 mai 2022) va permettre la mise sur le marché ces produits avec cette nouvelle DLC, il est nécessaire d’amender l’annexe dudit arrêté afin d’y modifier la ligne relative à la DLC des desserts lactés en fixant la DLC desdits produits à 45 jours à 6°C.",
+    "adopt": "À déterminer.",
+    "eif": "À déterminer.",
+    "tags": [
+     "표시"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/MAR/128",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-02",
+    "member": "모로코",
+    "type": "정규통보",
+    "topic": "표시",
+    "ko": "꿀 및 기타 양봉산물 품질·위생 시행령 개정안 — 수입 꿀 원산지 표시, ‘순수 꿀’·‘천연 꿀’ 등 표시 금지",
+    "orig": "Projet de décret modifiant et complétant le décret No. 2-17-463 du 25 safar 1439 (14 novembre 2017) relatif à la qualité et la sécurité sanitaire du miel et des autres produits de la ruche commercialisés",
+    "products": "Miel",
+    "hs": "0409",
+    "deadline": "2027-01-31",
+    "link": null,
+    "note": "",
+    "desc": "Les modifications concernent :L'amendement de l’article 10 du décret No. 2-17-463 précité en supprimant la mention “mélange de miel du Maroc et de miels d’importation” avec l’ajout d’une disposition concernant l’indication du pays d’origine pour le “miel d’importation”, visant une meilleure information du consommateur.Ajout des mentions qui ne peuvent pas figurer sur l’étiquetage du miel à savoir: “miel pur”, “miel 100% pur” et “miel naturel”, afin qu'elles ne portent confusion dans l'esprit du consommateur et qu’elles ne constituent une concurrence déloyale aux produits dont l'étiquetage est conforme.",
+    "adopt": "À déterminer",
+    "eif": "À déterminer",
+    "tags": [
+     "표시"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/CHE/109",
+    "more": 0,
+    "area": "SPS",
+    "group": "식품안전",
+    "date": "2026-12-04",
+    "member": "스위스",
+    "type": "정규통보",
+    "topic": "위생·시설",
+    "ko": "동물성 식품령 개정안 — 육류 건식 숙성 위생·가공 최소요건 등 신설(EU 853/2004와 동등성 확보)",
+    "orig": "Ordinance on food of Animal Origin",
+    "products": "Meat of bovine animals, fresh or chilled (HS code(s): 0201); Natural honey. (HS code(s): 0409); Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, inter-esterified, re-esterified or elaidinised, whether or not refined, but not further prepared (HS code(s): 1516); Animal, vegetable or microbial fats and oils and their fractions, boiled, oxidised, dehydr",
+    "hs": "0201, 0409, 1516, 1518, 170290",
+    "deadline": "2027-02-02",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NCHE109.docx",
+    "note": "",
+    "desc": "The revision contains minimal hygenic and processing requirements for the dry ageing of meat. For ultra-processed food of animal origin as e.g. additives new requirements are imposed regarding raw material, processing and treatment procedures. These amendments enable Switzerland to be equivalent to the regulation (EC) 853/2004.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "위생·시설"
+    ]
+   },
+   {
+    "sym": "G/TBT/N/CHL/569/Add.1",
+    "more": 0,
+    "area": "TBT",
+    "group": "식품 TBT",
+    "date": "2026-12-02",
+    "member": "칠레",
+    "type": "추가통보",
+    "topic": "표시",
+    "ko": "식품위생규칙(최고령 제977/96호) 무글루텐 표시 및 무글루텐 식품 제조 GMP 지침 개정 추가통보 — 추가통보 내용은 원문 확인 필요",
+    "orig": "Consulta Pública de Modificación del Decreto Supremo N°977/96, Ministerio de Salud, Reglamento Sanitario de los Alimentos, Artículo 516 y Otros Relacionados con la Rotulación Libre de Gluten. Directrices para un Programa de Buenas Prácticas de Fabricación para Elaboración de Alimentos Libres de Gluten",
+    "products": "Alimentos libre de gluten",
+    "hs": "",
+    "deadline": null,
+    "link": null,
+    "note": "",
+    "desc": "",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "표시"
+    ]
+   },
+   {
+    "sym": "G/TBT/N/EU/1230/Add.1",
+    "more": 0,
+    "area": "TBT",
+    "group": "식품 TBT",
+    "date": "2026-12-02",
+    "member": "유럽연합",
+    "type": "추가통보",
+    "topic": "유기식품",
+    "ko": "유기 사육 자돈·어린 돼지 비유기 단백질 사료 허용 위임규정안 철회 — 기본규정(EU 2018/848) 개정에 반영",
+    "orig": "Draft Commission Delegated Regulation amending Annex II to Regulation (EU) 2018/848 of the European Parliament and of the Council as regards the authorisation to use non-organic protein feed in the nutrition of piglets and young poultry",
+    "products": "Organic products",
+    "hs": "",
+    "deadline": null,
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/TBTN26/EU1230A1.docx",
+    "note": "",
+    "desc": "The derogation proposed by the EC in the draft delegated act has been taken up in the basic act (Regulation 2018/848) during its ongoing revision. Therefore, the draft is withdrawn.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "유기식품"
+    ]
+   },
+   {
+    "sym": "G/TBT/N/ARE/727",
+    "more": 5,
+    "area": "TBT",
+    "group": "식품 TBT",
+    "date": "2026-12-04",
+    "member": "걸프 6개국 공동",
+    "type": "정규통보",
+    "topic": "품질규격",
+    "ko": "가향 요구르트 표준안",
+    "orig": "Flavoured yoghurt",
+    "products": "Flavoured yoghurt ICS: 67.100.10",
+    "hs": "",
+    "deadline": "2027-02-02",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/TBTN26/ARE727.docx",
+    "note": "공동 통보 번호: G/TBT/N/ARE/727, G/TBT/N/BHR/799, G/TBT/N/KWT/794, G/TBT/N/OMN/621, G/TBT/N/QAT/772, G/TBT/N/SAU/1460",
+    "desc": "This standard applies to flavored yoghurt, intended for direct consumption .",
+    "adopt": "",
+    "eif": "Generally, six months after publication in the Official Gazette",
+    "tags": [
+     "품질규격"
+    ]
+   },
+   {
+    "sym": "G/TBT/N/USA/2334",
+    "more": 0,
+    "area": "TBT",
+    "group": "식품 TBT",
+    "date": "2026-12-04",
+    "member": "미국",
+    "type": "정규통보",
+    "topic": "표시",
+    "ko": "식품 표시 규정 일괄 준수일 설정 — 2027~2028년 공포 규정은 2030.1.1부터 적용",
+    "orig": "Uniform Compliance Date for Food Labeling Regulations",
+    "products": "Food labeling; Food products in general (ICS code(s): 67.040)",
+    "hs": "",
+    "deadline": "2027-02-01",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/TBTN26/USA2334.docx",
+    "note": "",
+    "desc": "Final action; announcement of a uniform compliance date - The Food and Drug Administration (FDA or we) is establishing 1 January 2030, as the uniform compliance date for food labeling regulations that are published on or after 1 January 2027, and on or before 31 December 2028. We periodically announce uniform compliance dates for new food labeling requirements to minimize the economic impact of labeling changes.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "표시"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/THA/818",
+    "more": 0,
+    "area": "SPS",
+    "group": "동물위생",
+    "date": "2026-11-30",
+    "member": "태국",
+    "type": "긴급통보",
+    "topic": "영장류 수입금지(에볼라)",
+    "ko": "케냐산 원숭이 등 영장류 수입·경유 일시 금지(긴급, 에볼라)",
+    "orig": "The DLD order on temporary suspension of importation or transit of monkeys and other animals belonging to the order Primates from the Republic of Kenya to prevent the spread of Ebola virus disease (EVD)",
+    "products": "Monkeys and other animals belonging to the order Primates",
+    "hs": "010611",
+    "deadline": null,
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NTHA818.docx",
+    "note": "식품 관련성 낮음",
+    "desc": "The World Health Organization (WHO) has reported an outbreak of Ebola virus disease (EVD) in the area of the Republic of Kenya. Therefore, it is necessary for Thailand to prevent the entry of Ebola virus disease into the country. By the virtue of the Animal Epidemics Act B.E. 2558 (2015), the importation or transit of monkeys and other animals belonging to the order Primates from the Republic of Kenya has been temporarily suspended.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "수입관리",
+     "동물검역"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/THA/819",
+    "more": 0,
+    "area": "SPS",
+    "group": "동물위생",
+    "date": "2026-11-30",
+    "member": "태국",
+    "type": "긴급통보",
+    "topic": "영장류 수입금지(에볼라)",
+    "ko": "나이지리아산 원숭이 등 영장류 수입·경유 일시 금지(긴급, 에볼라)",
+    "orig": "The DLD order on temporary suspension of importation or transit of monkeys and other animals belonging to the order Primates from the Federal Republic of Nigeria to prevent the spread of Ebola virus disease (EVD)",
+    "products": "Monkeys and other animals belonging to the order Primates",
+    "hs": "010611",
+    "deadline": null,
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NTHA819.docx",
+    "note": "식품 관련성 낮음",
+    "desc": "The World Health Organization (WHO) has reported an outbreak of Ebola virus disease (EVD) in the area of the Federal Republic of Nigeria. Therefore, it is necessary for Thailand to prevent the entry of Ebola virus disease into the country. By the virtue of the Animal Epidemics Act B.E. 2558 (2015), the importation or transit of monkeys and other animals belonging to the order Primates from the Federal Republic of Nigeria has been temporarily suspended.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "수입관리",
+     "동물검역"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/COL/281/Add.5",
+    "more": 0,
+    "area": "SPS",
+    "group": "동물위생",
+    "date": "2026-12-01",
+    "member": "콜롬비아",
+    "type": "추가통보",
+    "topic": "반려동물 검역",
+    "ko": "반려견·고양이 입출국 위생요건 개정 결의(제00023102호, 2026.11.25) 채택",
+    "orig": "Resolución No. 00023102 del 25 de noviembre 2026 \"Por la cual se actualizan los requisitos sanitarios para el ingreso y salida del país de perros y gatos domésticos y se dictan otras disposiciones\" (Resolution No. 00023102, of 25 November 2026, updating the health requirements for the entry into and exit from the country of domestic dogs and cats, and laying down other provisions)The Republic of Colombia hereby notifies the issuance of Resolution No. 00023102, of 25 November 2026, updating the health requirements for the entry into and exit from the country of domestic dogs and cats, and layin",
+    "products": "Dogs and cats",
+    "hs": "0106",
+    "deadline": null,
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NCOL281A5.docx",
+    "note": "식품 관련성 낮음",
+    "desc": "Resolución No. 00023102 del 25 de noviembre 2026 \"Por la cual se actualizan los requisitos sanitarios para el ingreso y salida del país de perros y gatos domésticos y se dictan otras disposiciones\" (Resolution No. 00023102, of 25 November 2026, updating the health requirements for the entry into and exit from the country of domestic dogs and cats, and laying down other provisions)The Republic of Colombia hereby notifies the issuance of Resolution No. 00023102, of 25 November 2026, updating the health requirements for the entry into and exit from the country of domestic dogs and cats, and laying down other provisions, the objective of which is to update the health requirements for the entry into and exit from the country of domestic dogs and cats, and to lay down other provisions, which applies to all natural and legal persons who bring domestic dogs and/or cats into or who take them out of the country, as well as those involved in the entry, reshipping and international transit of those animals. The notified Resolution was published in Official Journal No. 53.702 on 26 November 2026, and entered into force the same day, repealing ICA Resolution No. 100164 of 2021.https://www.ica.gov.co/getattachment/ad2d24f3-58b9-40b1-9ccd-2ffefcbf9a24/2026R000023102.aspxhttps://members.wto.org/crnattachments/2026/SPS/COL/26_06282_00_s.pdf",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "동물검역"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/NZL/799",
+    "more": 0,
+    "area": "SPS",
+    "group": "동물위생",
+    "date": "2026-12-02",
+    "member": "뉴질랜드",
+    "type": "정규통보",
+    "topic": "수입위생기준",
+    "ko": "사슴과 동물 생식물질(정액·수정란) 수입위생기준(2027) 제정안",
+    "orig": "Import Health Standard: Cervine Germplasm 2027",
+    "products": "Cervine semen (051199) and cervine embryos (051199)",
+    "hs": "051199",
+    "deadline": "2027-02-12",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NNZL799.docx",
+    "note": "식품 관련성 낮음",
+    "desc": "MPI is proposing a new import health standard (IHS) for frozen cervine germplasm (semen and in vivo-derived embryos) from all countries.It will replace the existing IHSs for cervine semen and embryos from Australia and the United Kingdom.A generic IHS for cervine germplasm allows any country to export cervine germplasm to New Zealand if New Zealand's biosecurity requirements are met. Countries that meet these requirements will need to negotiate a country-specific veterinary certificate with MPI before trade can commence.The Risk Management Proposal: Import Health Standard: Cervine Germplasm 2027 explains how MPI assessed the options for managing risk organisms and discusses the rationale behind the risk mitigation measures.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "수입관리",
+     "동물검역"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/CHL/887/Add.1",
+    "more": 0,
+    "area": "SPS",
+    "group": "동물위생",
+    "date": "2026-12-04",
+    "member": "칠레",
+    "type": "추가통보",
+    "topic": "수입요건",
+    "ko": "비상업용 동물성 시료·제품 수입허가 결의(제11.094호) 공포·시행(2026.12.3) — 기존 결의 제4.467호 폐지",
+    "orig": "Resolución Exenta No 11.094 de 2026, que “Regula el ingreso a Chile de muestras o productos de origen o uso animal sin multas comerciales mediante permiso de importación pecuario y deroga Resolución No. 4.467 de 2018”",
+    "products": "Muestras de productos de origen o uso animal, sin fines comerciales",
+    "hs": "02, 16",
+    "deadline": null,
+    "link": null,
+    "note": "",
+    "desc": "Chile comunica que la Resolución Exenta No. 11.094 de 2026, que \"Regula el ingreso a Chile de muestras o productos de origen o uso animal sin multas comerciales mediante permiso de importación pecuario y deroga Resolución No. 4.467 de 2018\", fue publicada en el Diario Oficial del Estado el día 3 de diciembre de 2026, entrando en vigor a partir de dicha fecha.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "수입관리",
+     "동물검역"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/COL/420/Add.1",
+    "more": 0,
+    "area": "SPS",
+    "group": "동물위생",
+    "date": "2026-12-04",
+    "member": "콜롬비아",
+    "type": "추가통보(긴급)",
+    "topic": "가금 수입제한(HPAI)",
+    "ko": "칠레산 가금·유전물질·위험 산물 수입위생증명 발급 중단 해제(결의 제00022759호, 2026.11.19)",
+    "orig": "RESOLUCIÓN No. 00022759 “Por la cual se levanta la medida temporal de suspensión de emisión de documentos zoosanitarios de importación (DZI) para aves vivas, material genético, productos y subproductos de riesgo susceptibles de transmitir la Influenza Aviar de Alta Patogenicidad (IAAP), procedentes de la República de Chile, declarada mediante Resolución ICA 00007227 de 2026”",
+    "products": "Aves vivas, material genético, productos y subproductos de riesgo susceptibles de transmitir la Influenza Aviar de Alta Patogenicidad (IAAP)",
+    "hs": "",
+    "deadline": null,
+    "link": null,
+    "note": "",
+    "desc": "La República de Colombia informa la expedición de la Resolución ICA 00022759 del 19 de noviembre de 2026 \"Por la cual se levanta la medida temporal de suspensión de emisión de documentos zoosanitarios de importación (DZI) para aves vivas, material genético, productos y subproductos de riesgo susceptibles de transmitir la Influenza Aviar de Alta Patogenicidad (IAAP), procedentes de la República de Chile, declarada mediante Resolución ICA 00007227 de 2026\", la cual tiene por objeto levantar la medida temporal de suspensión de emisión de documentos zoosanitarios de importación (DZI) para aves vivas, material genético, productos y subproductos de riesgo susceptibles de transmitir la Influenza Aviar de Alta Patogenicidad (IAAP), procedentes de la República de Chile, considerando que el Evento No. 7393, reportado el 24 de marzo de 2026, y el Evento No. 7405, reportado el 30 de marzo de 2026, se encuentran en estado resuelto, y que la República de Chile se autodeclaró como país libre de Influenza Aviar de Alta Patogenicidad, autodeclaración publicada por la Organización Mundial de Sanidad Animal (OMSA) el 2 de julio de 2026, restableciendo así su estatus sanitario.Para la importación de aves vivas, material genético, productos y subproductos que representen riesgo de transmitir la IAAP, se deberá cumplir con los requisitos sanitarios acordados entre ambos países.Esta resolución fue publicada en el Diario Oficial No. 53.696 del 20 de noviembre de 2026, fecha a partir de la cual entró en vigencia y deroga la Resolución ICA 00007227 de 2026.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "가축질병"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/BRA/2561",
+    "more": 0,
+    "area": "SPS",
+    "group": "식물검역",
+    "date": "2026-12-02",
+    "member": "브라질",
+    "type": "정규통보",
+    "topic": "종자 검역",
+    "ko": "루드베키아 히르타(Rudbeckia hirta) 종자 수입 식물검역요건안(원산지 무관)",
+    "orig": "Draft. Establishes the phytosanitary requirements for the importation of seeds of Rudbeckia hirta produced in any origin",
+    "products": "Black-eyed Susan (Rudbeckia hirta)",
+    "hs": "120930",
+    "deadline": "2027-01-31",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NBRA2561.docx",
+    "note": "",
+    "desc": "Draft Ordinance aiming to establish the phytosanitary requirements for the import of seeds (Category 4) of Rudbeckia hirta produced in any origin. The consignments must be accompanied by a Phytosanitary Certificate, issued by the National Plant Protection Organization – NPPO of the country of origin, as detailed on the Draft Ordinance.",
+    "adopt": "To be determined.",
+    "eif": "To be determined.",
+    "tags": [
+     "식물검역"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/PER/1140",
+    "more": 0,
+    "area": "SPS",
+    "group": "식물검역",
+    "date": "2026-12-02",
+    "member": "페루",
+    "type": "정규통보",
+    "topic": "수입요건",
+    "ko": "폴란드산 생 사과 수입 식물검역요건안",
+    "orig": "Proyecto de Resolución Directoral para el establecimiento de requisitos fitosanitarios de necesario cumplimiento en la importación de manzana fruta fresca (Malus domestica Borkh.) de origen y procedencia Polonia",
+    "products": "Manzana fruta fresca (Malus domestica) (códigos del SA: 0808.10.00.00)",
+    "hs": "080810",
+    "deadline": "2027-01-31",
+    "link": null,
+    "note": "",
+    "desc": "Se culminó el análisis de riesgo de plagas para la importación de manzana fruta fresca (Malus domestica Borkh.) de origen y procedencia Polonia y se proponen los requisitos fitosanitarios para su importación al Perú.",
+    "adopt": "Por determinar.",
+    "eif": "A partir de su publicación en el diario Oficial El Peruano.",
+    "tags": [
+     "식물검역"
+    ]
+   },
+   {
+    "sym": "G/SPS/N/ISR/19",
+    "more": 0,
+    "area": "SPS",
+    "group": "식물검역",
+    "date": "2026-12-04",
+    "member": "이스라엘",
+    "type": "정규통보",
+    "topic": "수입요건",
+    "ko": "브라질·중국·에콰도르·인도·페루·태국산 식용 생강 뿌리줄기 수입요건 개정",
+    "orig": "Updated requirements for the import of fresh ginger (Zingiber officinale) rhizomes for consumption to Israel from Brazil, China, Ecuador, India, Peru and Thailand",
+    "products": "Fresh ginger (Zingiber officinale) rhizomes for consumption",
+    "hs": "07",
+    "deadline": "2027-01-01",
+    "link": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NISR19.docx",
+    "note": "",
+    "desc": "Following the detection of the quarantine pest Ralstonia solanacearum in consignments of fresh ginger imported to Israel and the known risks thereof of this commodity being used outside its intended use for consumption, PPIS plans to introduce an update to the phytosanitary import requirements applicable to this commodity from the approved source countries: Brazil, China, Ecuador, India, Peru and Thailand.As of 1 January 2027, we will be requiring either that the rhizomes originate in an area free from Ralstonia solanacearum, or that the rhizomes originate in an officially registered and supervised production site established as free from Ralstonia solanacearum, with consignments tested pre-export and found free from Ralstonia solanacearumThis requirement is additional to the existing import requirements for fresh rhizomes of ginger for consumption, and does not replace them. Accordingly, consignments of ginger from the approved source countries must be accompanied by a Phytosanitary Certificate, issued by the National Plant Protection Organization, with the following Additional Declaration:“The consignment originates in an area established by the national plant protection organization in the country of origin as being free from Ralstonia solanacearum in accordance with the relevant International Standards for Phytosanitary Measures (ISPM4). This pest freedom status has been communicated in advance in writing and accepted by PPIS.”The name of the area should be specified in the Phytosanitary Certificate.OR\"The consignment originates in a site of production:(i) which is registered and supervised by the national plant protection organization in the country of origin and;(ii) in which official inspections have been carried out prior to harvest and no presence or signs of Ralstonia solanacearum have been found and;(iii) prior to export, a representative sample of the consignment has been tested using appropriate molecular methods and found free from Ralstonia solanacearumThis update has been communicated to the source countries prior to this notification.",
+    "adopt": "",
+    "eif": "",
+    "tags": [
+     "식물검역"
+    ]
+   }
+  ],
+  "criteria": [
+   "WTO ePing API에서 배포일 기준으로 해당 기간의 SPS 통보 전체와 TBT 통보 전체를 수집",
+   "여러 회원국이 같은 문서로 낸 공동 통보는 1건으로 병합",
+   "TBT는 ICS 67번대(식품기술), ePing 키워드 \"Food standards\", HS 1~24류(식품) 중 하나에 해당하는 건을 고른 뒤 Claude가 원문을 읽고 가감(담당자 검토 전 초안)",
+   "SPS와 같은 문서를 TBT로도 낸 경우 TBT 쪽을 빼고 SPS 건 비고에 표시",
+   "사료·사료첨가물은 동물위생으로 분류",
+   "SPS 통보라도 담배·전자담배 등 식품이 아닌 제품은 제외",
+   "TBT 제외: G/TBT/N/NZL/163 — 가축 섭취용 농업용 억제제 제품(사료성) 그룹표준안 — 식품 아님",
+   "TBT 제외: G/TBT/N/THA/830 — SPS 통보 G/SPS/N/THA/820과 같은 고시(중복)",
+   "TBT 제외: G/TBT/N/USA/424/Add.9 — 식물·목재 레이시법 신고 정보수집 승인 연장, 식품 아님"
+  ],
+  "seq": 8
  }
 ]
